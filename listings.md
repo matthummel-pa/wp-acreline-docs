@@ -2,7 +2,7 @@
 
 Listings are a custom post type. Add them under **Listings** in wp-admin. The public grid and the single listing page read those posts. The homepage search reads the same inventory in the browser (`window.ACRELINE.listings`).
 
-Each listing has classic field boxes (not the block editor): price, beds, baths, size, status, type, photos, open house, tours, and the rest of the detail fields. Which of those appear in public is controlled under **Appearance → Acreline Settings → Listings**.
+Each listing has classic field boxes (not the block editor): price, beds, baths, size, status, type, photos, open house, tours, and the rest of the detail fields. Which of those appear in public is controlled under **Appearance → Theme Settings → Listings**.
 
 ## Cards and the grid
 

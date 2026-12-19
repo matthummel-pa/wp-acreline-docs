@@ -6,7 +6,7 @@ Live concept demo: [acreline.matthummel.com](https://acreline.matthummel.com/). 
 
 ## Owner guide
 
-Plain-language guides for running your site. New here? Start with **[Getting started](getting-started.md)**. Inside WordPress, the same topics are under **Appearance → Theme Settings** and **Appearance → Acreline Support**.
+Plain-language guides for running your site. New here? Start with **[Getting started](getting-started.md)**. Inside WordPress, the same topics are under **Appearance → Theme Settings** (the Support group).
 
 | Guide | What it covers |
 | --- | --- |

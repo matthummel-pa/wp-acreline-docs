@@ -2,7 +2,7 @@
 
 Agents are their own post type under **Agents**. The public agents page and each profile read those posts.
 
-**Appearance → Acreline Settings → Agents** toggles profile sections:
+**Appearance → Theme Settings → Agents** toggles profile sections:
 
 - Performance stats (homes sold, volume, days on market)
 - Social links
