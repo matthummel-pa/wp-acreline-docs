@@ -1,6 +1,8 @@
 # Branding and styles
 
-Acreline ships with named color styles (paper, ink, and accent). Pick one in **Appearance → Customize** or on the General tab of Acreline Settings. The public site can show a style switcher so a visitor can preview styles. That choice is saved in the browser (`ks-color-scheme`). It does not change the saved site default for other visitors.
+Acreline ships with named color styles (paper, ink, and accent). The free version has Forest, Navy, and Charcoal, plus custom accent, paper, and ink pickers. **Acreline Pro** adds Clay, Burgundy, Harvest, Lake, and Orchard. Pick one in **Appearance → Customize → Colors** or on the General tab of **Appearance → Theme Settings**.
+
+Fonts work the same way: three in the free version and ten in Pro, all self-hosted (no Google Fonts requests). Pick them in **Appearance → Customize → Typography**. The public site can show a style switcher so a visitor can preview styles. That choice is saved in the browser (`ks-color-scheme`). It does not change the saved site default for other visitors.
 
 Use your own logo through **Appearance → Customize → Site Identity**, the standard WordPress logo control.
 

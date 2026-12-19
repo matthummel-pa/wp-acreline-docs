@@ -1,6 +1,6 @@
 # License and updates
 
-Acreline is sold the same way as Cobble & Candle. Freemius is the merchant of record: checkout, tax, the license, the receipt, the zip, and buyer updates. The theme is GPL v2 or later. A license buys updates and email support. An expired license does not turn the theme’s features off.
+Acreline comes in two versions through Freemius: a **free download** and **Acreline Pro**. Freemius is the merchant of record for Pro: checkout, tax, the license, the receipt, the zip, and updates. Both versions are GPL v2 or later. A Pro license buys the Pro features, a year of updates, and ticket and email support. An expired license does not turn any feature off.
 
 ## Where to buy
 
@@ -9,9 +9,22 @@ Acreline is sold the same way as Cobble & Candle. Freemius is the merchant of re
 
 There is no second product URL. The live demo in the Freemius product is [acreline.matthummel.com](https://acreline.matthummel.com/).
 
-## Plans
+## Free and Pro
 
-One annual plan. Checkout asks how many sites to license. Every tier includes a year of updates, email support, and a 30-day refund.
+| | Free | Pro |
+| --- | --- | --- |
+| Every page template, all 32 blocks | Yes | Yes |
+| Listings, agents, showing requests, setup wizard | Yes | Yes |
+| Color styles | Forest, Navy, Charcoal, plus custom accent, paper, and ink | Adds Clay, Burgundy, Harvest, Lake, Orchard |
+| Fonts | 3 | 10 |
+| Tools → Block Generator | No | Yes |
+| Support | Guides and GitHub issues | Tickets and email |
+
+If a Pro site goes back to the free version, its pages stay. Pro color styles fall back to Forest and Pro fonts fall back to Inter. Blocks made with the Block Generator stay in the content but are hidden from the inserter.
+
+## Pro plans
+
+One annual plan. Checkout asks how many sites to license. Every tier includes a year of updates, ticket and email support, and a 30-day refund.
 
 | Tier | Sites | Price | Billing |
 | --- | --- | --- | --- |
@@ -21,7 +34,7 @@ One annual plan. Checkout asks how many sites to license. Every tier includes a 
 
 ## After purchase
 
-1. Download `acreline.zip` and upload it under **Appearance → Themes**.
+1. Download `acreline.zip` and upload it under **Appearance → Themes**. If the free version is already installed, activating the license on its account screen installs Pro over it and keeps your content and settings.
 2. Open the Freemius account screen under **Appearance** and activate the license.
 3. Later versions arrive through that same screen. You do not need a GitHub token.
 

@@ -4,7 +4,7 @@ A showing request is a form on the public site. It creates a **Booking** post. I
 
 ## What the visitor sees
 
-The form asks for the property and a requested time, plus the optional fields you leave on under **Appearance → Acreline Settings → Bookings**. Submit goes to the theme’s bookings endpoint and stores the request.
+The form asks for the property and a requested time, plus the optional fields you leave on under **Appearance → Theme Settings → Bookings**. Submit goes to the theme’s bookings endpoint and stores the request.
 
 ## What you do next
 

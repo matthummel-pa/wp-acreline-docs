@@ -12,7 +12,7 @@ The theme source is `matthummel-pa/wp-acreline`. It is a Sage 11 theme (Blade, T
 
 ## Freemius
 
-`functions.php` calls the Freemius SDK with empty product id, public key, and plan id constants until those values exist. Do not commit a secret key or an API token. Plan shape, when filled in, is one annual plan with license counts of 1, 5, and unlimited at $59.99, $99.99, and $199.99. See [License and updates](license-and-updates.md).
+`functions.php` calls the Freemius SDK with empty product id, public key, and plan id constants until those values exist. Do not commit a secret key or an API token. The theme is freemium: Pro code lives only in `app/pro__premium_only/`, which `style.css` lists with `@fs_premium_only` so Freemius leaves it out of the free zip, and `acreline_is_pro()` is the one gate. Plan shape, when filled in, is one annual Pro plan with license counts of 1, 5, and unlimited at $59.99, $99.99, and $199.99. See [License and updates](license-and-updates.md).
 
 Filters used by the theme:
 
